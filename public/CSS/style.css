@@ -1,0 +1,7 @@
+body { font-family: Arial, sans-serif; background-color: #f4f4f9; padding: 20px; }
+h1 { color: #333; text-align: center; }
+.trajets-container { display: flex; flex-direction: column; gap: 15px; max-width: 600px; margin: 0 auto; }
+.trajet-card { background: white; padding: 20px; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+.trajet-villes { font-size: 1.2em; color: #2c3e50; margin-bottom: 10px; }
+.trajet-details { color: #555; line-height: 1.5; }
+.badge { font-weight: bold; color: #27ae60; }
